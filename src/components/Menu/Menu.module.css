@@ -1,0 +1,32 @@
+
+.cabecalho {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    height: 122px;
+    padding: 0 2rem;
+}
+
+.navegacao {
+    display: flex;
+    align-items: center;
+    column-gap: 3rem;
+}
+
+.logo {
+    height: 80px;
+    width: auto;
+    object-fit: contain;
+}
+
+@media (max-width: 774px) {
+    .cabecalho {
+        height: 72px;
+        flex-direction: row;
+        gap: 1rem;
+    }
+    .logo {
+        height: 50px;
+    }
+}
