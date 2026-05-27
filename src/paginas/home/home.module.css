@@ -1,0 +1,17 @@
+.tituloHome {
+  text-align: center;
+  font-size: 3.5rem;
+  margin-top: 25px;
+  color: var(--verde-escuro);
+}
+
+.paragrafoHome {
+  text-align: center;
+  font-size: 1.5rem;
+  margin-top: 10px;
+  margin-bottom: 30px;
+  padding: 0 170px;
+  color: var(--verde-escuro);
+  word-spacing: 5px;
+  text-indent: 30px;
+}

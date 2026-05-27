@@ -1,0 +1,92 @@
+.secaoFormulario {
+  width: 100%;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  background-color: transparent;
+}
+
+.formularioContainer {
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 600px;
+  border: 1px solid #eee;
+}
+
+.formularioHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.formularioTitulo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #333;
+  padding-bottom: 1px;
+}
+
+.formularioTitulo::after {
+  content: "";
+  position: absolute;
+  background-color: #48c03b;
+  width: 200px;
+  height: 3px;
+  border-radius: 30px;
+  left: 490px;
+  bottom: -80px;
+}
+
+.formularioForm {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.inputFormulario {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.inputFormulario label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #444;
+}
+
+.inputFormulario input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  background-color: #fcfcfc;
+  box-shadow: inset 2px 2px 4px rgba(0, 0, 0, 0.03);
+  font-size: 14px;
+  outline: none;
+}
+
+.inputFormulario input:focus {
+  border-color: #43b649;
+}
+
+.btnSubmit {
+  grid-column: span 2;
+  background-color: #31bd4b;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.2s;
+}
+
+.btnSubmit:hover {
+  background-color: #268f40;
+}

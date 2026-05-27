@@ -2,19 +2,19 @@ import { BrowserRouter, Route, Routes } from "react-router";
 import "./App.css";
 import Home from "./paginas/home/home";
 import SalaRotacao from "./paginas/salarotacao/salarotacao";
-import Contatos from "./paginas/contatos/contatos";
-import Menu from "./components/Menu/Menu";
-import Banner from "./components/Banner/Banner";
+import PaginaPadrao from "./components/PaginaPadrao/PaginaPadrao";
+import PersonagemRecomendado from "./paginas/personagemRecomendado/personagemRecomendado";
+
 
 const App = () => {
   return (
     <BrowserRouter>
-      <Menu />
-      <Banner />
       <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/salarotacao" element={<SalaRotacao />} />
-        <Route path="/contatos" element={<Contatos />} />
+        <Route path="/" element={<PaginaPadrao />}>
+          <Route index element={<Home />} />
+          <Route path="/salarotacao" element={<SalaRotacao />} />
+          <Route path="/personagemRecomendado" element={<PersonagemRecomendado />} />
+        </Route>
         <Route path="*" element={<div>Erro 404 - Página não encontrada</div>} />
       </Routes>
     </BrowserRouter>

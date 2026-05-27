@@ -1,0 +1,227 @@
+[
+  {
+	 "id": 1,
+	 "img": "/assets/participantes/p1.jpg",
+	 "descricao": "Barf Bag (27º) - Apagada" 
+},
+  {
+	 "id": 2,
+	 "img": "/assets/participantes/p2.jpg",
+	 "descricao": "Basketball (23ª) - Apagada" 
+},
+  {
+	 "id": 3, 
+	 "img": "/assets/participantes/p3.jpg",
+	 "descricao": "Bell (28ª)" 
+},
+  {
+	 "id": 4,
+	 "img": "/assets/participantes/p4.jpg",
+	 "descricao": "Black Hole" 
+},
+  {
+	 "id": 5,
+	 "img": "/assets/participantes/p5.jpg",
+	 "descricao": "Bomby (29º)" 
+},
+  {
+	 "id": 6,
+	 "img": "/assets/participantes/p6.jpg",
+	 "descricao": "Book" 
+},
+  {
+	 "id": 7,
+	 "img": "/assets/participantes/p7.jpg",
+	 "descricao": "Bottle (14ª)" 
+},
+  {
+	 "id": 8,
+	 "img": "/assets/participantes/p8.jpg",
+	 "descricao": "Cake (35º)" 
+},
+  {
+	 "id": 9,
+	 "img": "/assets/participantes/p9.jpg",
+	 "descricao": "Clock (37º)" 
+},
+  {
+	 "id": 10,
+	 "img": "/assets/participantes/p10.jpg",
+	 "descricao": "Cloudy (42º)" 
+},
+  {
+	 "id": 11,
+	 "img": "/assets/participantes/p11.jpg",
+	 "descricao": "Coiny (32º)" 
+},
+  {
+	 "id": 12,
+	 "img": "/assets/participantes/p12.jpg",
+	 "descricao": "Donut" 
+},
+  {
+	 "id": 13,
+	 "img": "/assets/participantes/p13.jpg",
+	 "descricao": "Eggy (39ª)" 
+},
+  {
+	 "id": 14,
+	 "img": "/assets/participantes/p14.jpg",
+	 "descricao": "Eraser (25º)" 
+},
+  {
+	 "id": 15,
+	 "img": "/assets/participantes/p15.jpg",
+	 "descricao": "Fanny" 
+},
+  {
+	 "id": 16,
+	 "img": "/assets/participantes/p16.jpg",
+	 "descricao": "Foldy (44ª)" 
+},
+  {
+	 "id": 17,
+	 "img": "/assets/participantes/p17.jpg",
+	 "descricao": "Fries (38º)" 
+},
+  {
+	 "id": 18,
+	 "img": "/assets/participantes/p18.jpg",
+	 "descricao": "Gaty (24ª) - Apagada" 
+},
+  {
+	 "id": 19,
+	 "img": "/assets/participantes/p19.jpg",
+	 "descricao": "Golf Ball" 
+},
+  {
+	 "id": 20,
+	 "img": "/assets/participantes/p20.jpg",
+	 "descricao": "Grassy" 
+},
+  {
+	 "id": 21,
+	 "img": "/assets/participantes/p21.jpg",
+	 "descricao": "Ice Cube (20ª)" 
+},
+  {
+	 "id": 22,
+	 "img": "/assets/participantes/p22.jpg",
+	 "descricao": "Lightning (36º)" 
+},
+  {
+	 "id": 23,
+	 "img": "/assets/participantes/p23.jpg",
+	 "descricao": "Liy" 
+},
+  {
+	 "id": 24,
+	 "img": "/assets/participantes/p24.jpg",
+	 "descricao": "Marker" 
+},
+  {
+	 "id": 25,
+	 "img": "/assets/participantes/p25.jpg",
+	 "descricao": "Naily (41ª)" 
+},
+  {
+	 "id": 26,
+	 "img": "/assets/participantes/p26.jpg",
+	 "descricao": "Needle (26ª)" 
+},
+  {
+	 "id": 27,
+	 "img": "/assets/participantes/p27.jpg",
+	 "descricao": "Nickel (30º)" 
+},
+  {
+	 "id": 28,
+	 "img": "/assets/participantes/p28.jpg",
+	 "descricao": "Pen" 
+},
+  {
+	 "id": 29,
+	 "img": "/assets/participantes/p29.jpg",
+	 "descricao": "Pencil" 
+},
+  {
+	 "id": 30,
+	 "img": "/assets/participantes/p30.jpg",
+	 "descricao": "Pie (45ª)" 
+},
+  {
+	 "id": 31,
+	 "img": "/assets/participantes/p31.jpg",
+	 "descricao": "Pillow (18ª)" 
+},
+  {
+	 "id": 32,
+	 "img": "/assets/participantes/p32.jpg",
+	 "descricao": "Pin (21ª)" 
+},
+  {
+	 "id": 33,
+	 "img": "/assets/participantes/p33.jpg",
+	 "descricao": "Price Tag" 
+},
+  {
+	 "id": 34,
+	 "img": "/assets/participantes/p34.jpg",
+	 "descricao": "Puffball (33ª)" 
+},
+  {
+	 "id": 35,
+	 "img": "/assets/participantes/p35.jpg",
+	 "descricao": "Remote (40ª)" 
+},
+  {
+	 "id": 36,
+	 "img": "/assets/participantes/p36.jpg",
+	 "descricao": "Robot Flower (22ª)" 
+},
+  {
+	 "id": 37,
+	 "img": "/assets/participantes/p37.jpg",
+	 "descricao": "Rocky (34º)" 
+},
+  {
+	 "id": 38,
+	 "img": "/assets/participantes/p38.jpg",
+	 "descricao": "Saw (43ª)" 
+},
+  {
+	 "id": 39,
+	 "img": "/assets/participantes/p39.jpg",
+	 "descricao": "Snowball (16º)" 
+},
+  {
+	 "id": 40,
+	 "img": "/assets/participantes/p40.jpg",
+	 "descricao": "Teardrop (31ª)" 
+},
+  {
+	 "id": 41,
+	 "img": "/assets/participantes/p41.jpg",
+	 "descricao": "Tennis Ball" 
+},
+  {
+	 "id": 42,
+	 "img": "/assets/participantes/p42.jpg",
+	 "descricao": "Tree (15º)" 
+},
+  {
+	 "id": 43,
+	 "img": "/assets/participantes/p43.jpg",
+	 "descricao": "TV (17º)" 
+},
+  {
+	 "id": 44,
+	 "img": "/assets/participantes/p44.jpg",
+	 "descricao": "Winner" 
+},
+  {
+	 "id": 45,
+	 "img": "/assets/participantes/p45.jpg",
+	 "descricao": "Yellow Face (19º)" 
+}
+]

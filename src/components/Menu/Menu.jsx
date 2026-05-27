@@ -9,7 +9,7 @@ const Menu = () => {
       <nav className={styles.navegacao}>
         <MenuLink to="/">Home</MenuLink>
         <MenuLink to="/salarotacao">Sala Rotação</MenuLink>
-        <MenuLink to="/contatos">Contatos</MenuLink>
+        <MenuLink to="/personagemRecomendado">Personagem Recomendado</MenuLink>
       </nav>
     </header>
   );
